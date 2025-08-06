@@ -1,0 +1,120 @@
+/* App.css */
+
+/* Container styles */
+.container {
+  width: 50%;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Title styles */
+.title {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+/* List styles */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.list li:hover {
+  background-color: #f1f1f1;
+}
+
+/* Strikethrough item styles */
+.list li.stricken {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.btns{
+  display: flex;
+  flex-direction: row;
+}
+
+/* Remove button styles */
+.x-btn {
+  background-color: #EE4E4E;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.x-btn:hover {
+  background-color: #d50505;
+  transform: scale(1.2);
+}
+
+/* Input styles */
+input[type="text"] {
+  width: calc(100% - 80px);
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* Add button styles */
+.addbtn {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.addbtn:hover {
+  background-color: #45a049;
+  transform: scale(1.2);
+}
+
+.move{
+  background-color: #A1DD70;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 10px;
+}
+
+.move:hover{
+  background-color: #45a049;
+  transform: scale(1.2);
+}
